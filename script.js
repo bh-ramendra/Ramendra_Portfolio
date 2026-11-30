@@ -127,7 +127,7 @@ const EXPERIENCES = [
     key: "intel",
     role: "Software Engineer Intern",
     org: "Intel Corporation, Bengaluru, India",
-    date: "July 2025 – Present",
+    date: "July 2026 – Present",
     logo: "https://upload.wikimedia.org/wikipedia/commons/8/85/Intel_logo_2023.svg",
     points: [
       "Developing and optimizing firmware solutions for Google Chromebook platforms using coreboot.",
